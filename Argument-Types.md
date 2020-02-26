@@ -1,8 +1,8 @@
-# Trigger Parameters
+## Trigger Parameters
 
 Each listener to a trigger can be parameterized to an extent but all parameters are optional. Some parameters have a common type that is used across all the triggers, these parameter types are the entity type,  the block type and the item type parameters.
 
-## Entity Type Parameter
+### Entity Type Parameter
 
 These are most commonly used in either **src** and **tgt** parameter.
 
@@ -29,7 +29,7 @@ For illustration purposes look at the command below. This command will look for 
 | legs | Accepts an item type parameter. |
 | feet | Accepts an item type parameter. |
 
-## Block Type Parameter
+### Block Type Parameter
 
 For standardization purposes, we are going to format the block in the same way as the entity selectors but we will define the properties ourselves.
 
