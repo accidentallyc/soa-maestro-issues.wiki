@@ -17,28 +17,31 @@ For illustration purposes look at the command below. This command will look for 
 | type           | Accepts an entity type. For examples of this argument see [summon command](https://minecraft.gamepedia.com/Commands/summon). |
 | health | Accepts an integer. |
 | level | Accepts an integer. |
-| experience | ??? |
 | team           | Accepts a string.                                            |
-| tag            |                                                              |
-| score          |                                                              |
-| inventory | Accepts an item type parameter. Scans the entity's entire inventory. |
+| tag            | Accepts a string. |
+| score          | Accepts a map of Integers. Example `..., score:{deaths:..2, points:5}`                         |
+| inventory | Accepts an item type parameter. Scans the entity's entire inventory |
 | mainHand | Accepts an item type parameter. |
 | offHand | Accepts an item type parameter. |
-| head | Accepts an item type parameter. |
-| chest | Accepts an item type parameter. |
-| legs | Accepts an item type parameter. |
-| feet | Accepts an item type parameter. |
+| helmet | Accepts an item type parameter. |
+| chestplate | Accepts an item type parameter. |
+| leggings | Accepts an item type parameter. |
+| boots | Accepts an item type parameter. |
 
 ### Block Type Parameter
-
-For standardization purposes, we are going to format the block in the same way as the entity selectors but we will define the properties ourselves.
 
 | Parameters  | Description                                                  |
 | ----------- | ------------------------------------------------------------ |
 | id          | the [block id](https://minecraft.gamepedia.com/Java_Edition_data_values/Pre-flattening/Block_IDs) |
 | state | see [block states](https://minecraft.gamepedia.com/Block_states). |
 
-<u>Example block targets</u>
+### Item Type Parameter
+
+| Parameters  | Description                                                  |
+| ----------- | ------------------------------------------------------------ |
+| id          | Accepts [item id](https://minecraft.gamepedia.com/Java_Edition_data_values) |
+| count | Accepts an integer |
+| name | Accepts a string. Ignore text components like color |
 
 ```
 /maestro trigger when @BlockMine "tell @s diamonds" {tgt:{id:"diamond_block"}}
