@@ -55,3 +55,12 @@ This is the reverse of the EntityKill. The src and tgt here are swapped.
 | Parameters | Data Type   | Description          |
 | ---------- | ----------- | -------------------- |
 | src        | Entity Type | Player being revived |
+
+### Custom
+
+See [custom triggers](Custom-Triggers).
+
+| Parameters | Data Type   | Description          |
+| ---------- | ----------- | -------------------- |
+| src        | Entity Type | Player executing the trigger |
+| name       | String | Name of the custom trigger |
