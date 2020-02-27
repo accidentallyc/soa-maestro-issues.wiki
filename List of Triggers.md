@@ -23,7 +23,7 @@ When a player right clicks a block. This also fires when placing down a block.
 | Parameters | Data Type   | Description                  |
 | ---------- | ----------- | ---------------------------- |
 | src        | Entity Type | Entity performing the attack |
-| tgt        | Block Type  | Entity that is being hurt    |
+| tgt        | Entity Type | Entity that is being hurt    |
 
 ### EntityHurt
 
@@ -32,14 +32,14 @@ This is the reverse of the EntityAttack. The src and tgt here are swapped.
 | Parameters | Data Type   | Description                  |
 | ---------- | ----------- | ---------------------------- |
 | src        | Entity Type | Entity performing the attack |
-| tgt        | Block Type  | Entity that is being hurt    |
+| tgt        | Entity Type | Entity that is being hurt    |
 
 ### EntityKill
 
 | Parameters | Data Type   | Description                |
 | ---------- | ----------- | -------------------------- |
 | src        | Entity Type | Entity performing the kill |
-| tgt        | Block Type  | Entity that was killed     |
+| tgt        | Entity Type | Entity that was killed     |
 
 ### EntityDeath
 
@@ -48,7 +48,7 @@ This is the reverse of the EntityKill. The src and tgt here are swapped.
 | Parameters | Data Type   | Description                |
 | ---------- | ----------- | -------------------------- |
 | src        | Entity Type | Entity that was killed     |
-| tgt        | Block Type  | Entity performing the kill |
+| tgt        | Entity Type | Entity performing the kill |
 
 ### PlayerRevive
 
