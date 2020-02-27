@@ -12,38 +12,34 @@ For illustration purposes look at the command below. This command will look for 
 /maestro trigger when @EntityDeath "tell @s dead!" {src:{score:{points:100}, team:red}}
 ```
 
-| **Parameters** | Description                                                  |
-| -------------- | ------------------------------------------------------------ |
-| type           | Accepts an entity type. For examples of this argument see [summon command](https://minecraft.gamepedia.com/Commands/summon). |
-| health | Accepts an integer. |
-| level | Accepts an integer. |
-| team           | Accepts a string.                                            |
-| tag            | Accepts a string. |
-| score          | Accepts a map of Integers. Example `..., score:{deaths:..2, points:5}`                         |
-| inventory | Accepts an item type parameter. Scans the entity's entire inventory |
-| mainHand | Accepts an item type parameter. |
-| offHand | Accepts an item type parameter. |
-| helmet | Accepts an item type parameter. |
-| chestplate | Accepts an item type parameter. |
-| leggings | Accepts an item type parameter. |
-| boots | Accepts an item type parameter. |
+| **Parameters** | Data Type                                        | Description                             |
+| -------------- | -------------- | ------------------------------------------------------------ |
+| id          | String          | Accepts an [Entity Id](https://minecraft.gamepedia.com/Java_Edition_data_values/Pre-flattening/Entity_IDs). |
+| name | String          | Ignore text components like color |
+| health | Integer | Each heart is worth 2 points |
+| level | Integer |  |
+| team           | String                                       |                                             |
+| tag            | String |  |
+| score          | Integer Map |             |
+| inventory | Item Type Param | Scans the entity's entire inventory |
+| mainHand | Item Type Param |  |
+| offHand | Item Type Param |  |
+| helmet | Item Type Param |  |
+| chestplate | Item Type Param |  |
+| leggings | Item Type Param |  |
+| boots | Item Type Param |  |
 
 ### Block Type Parameter
 
-| Parameters  | Description                                                  |
-| ----------- | ------------------------------------------------------------ |
-| id          | the [block id](https://minecraft.gamepedia.com/Java_Edition_data_values/Pre-flattening/Block_IDs) |
-| state | see [block states](https://minecraft.gamepedia.com/Block_states). |
+| Parameters  | Data Type                                        | Description                                       |
+| ----------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| id          | String | Accepts a [Block Id](https://minecraft.gamepedia.com/Java_Edition_data_values/Pre-flattening/Block_IDs) |
+| state | Mixed Map |  |
 
 ### Item Type Parameter
 
-| Parameters  | Description                                                  |
-| ----------- | ------------------------------------------------------------ |
-| id          | Accepts [item id](https://minecraft.gamepedia.com/Java_Edition_data_values) |
-| count | Accepts an integer |
-| name | Accepts a string. Ignore text components like color |
-
-```
-/maestro trigger when @BlockMine "tell @s diamonds" {tgt:{id:"diamond_block"}}
-/maestro trigger when @BlockMine "tell @s darkoak" {tgt:{wood_type:"dark_oak"}}
-```
+| Parameters  | Data Type                                         | Description                                                  |
+| ----------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| id          | String | Accepts an [Item Id](https://minecraft.gamepedia.com/Java_Edition_data_values) |
+| count | Integer |  |
+| name | String | Ignore text components like color |
