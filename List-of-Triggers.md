@@ -50,11 +50,11 @@ This is the reverse of the EntityKill. The src and tgt here are swapped.
 | src        | Entity Type | Entity that was killed     |
 | tgt        | Entity Type | Entity performing the kill |
 
-### PlayerRevive
+### PlayerRespawn
 
 | Parameters | Data Type   | Description          |
 | ---------- | ----------- | -------------------- |
-| src        | Entity Type | Player being revived |
+| src        | Entity Type | Player being respawned|
 
 ### Custom
 
