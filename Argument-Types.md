@@ -34,7 +34,7 @@ For illustration purposes look at the command below. This command will look for 
 | Parameters  | Data Type                                        | Description                                       |
 | ----------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | id          | String | Accepts a [Block Id](https://minecraft.gamepedia.com/Java_Edition_data_values/Pre-flattening/Block_IDs) |
-| state | Mixed Map | Accepts a string as a key, and either a string, or a number as a value. See [Blockstates](https://minecraft.gamepedia.com/Block_states) |
+| state | Mixed Map | Accepts a string as a key, and either a string, boolean, or number as a value. See [Blockstates](https://minecraft.gamepedia.com/Block_states) |
 
 ### Item Type Parameter
 
