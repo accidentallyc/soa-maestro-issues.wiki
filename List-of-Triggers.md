@@ -1,6 +1,8 @@
 ## Triggers
 
-Before using these triggers, make sure you read the [Argument-Types](Argument-Types) page.
+When a command trigger is executed relative to and with respect to the entity that triggers the trigger. This means that commands with `@s` and `@p` will work.
+
+*Before using these triggers, make sure you read the [Argument-Types](Argument-Types) page.*
 
 ### BlockRightClick
 
@@ -20,35 +22,38 @@ When a player right clicks a block. This also fires when placing down a block.
 
 ### EntityAttack
 
-| Parameters | Data Type   | Description                  |
-| ---------- | ----------- | ---------------------------- |
-| src        | Entity Type | Entity performing the attack |
-| tgt        | Entity Type | Entity that is being hurt    |
+When a an entity directly hurts another entity using melee or projectile damage. Potions, and fire do not trigger this.
 
-### EntityHurt
+| Parameters | Data Type   | Description                                                  |
+| ---------- | ----------- | ------------------------------------------------------------ |
+| src        | Entity Type | Entity performing the attack                                 |
+| tgt        | Entity Type | Entity that is being hurt                                    |
+| weapon     | Item Type   | The weapon used to attack the target. It is similar to Entity Type's mainHand check but  it accounts for Tridents. |
 
-This is the reverse of the EntityAttack. The src and tgt here are swapped.
+### EntityAttacked
 
-| Parameters | Data Type   | Description                  |
-| ---------- | ----------- | ---------------------------- |
-| src        | Entity Type | Entity performing the attack |
-| tgt        | Entity Type | Entity that is being hurt    |
+This trigger is the same as EntityAttack, but with the src and tgt swapped. 
 
 ### EntityKill
 
-| Parameters | Data Type   | Description                |
-| ---------- | ----------- | -------------------------- |
-| src        | Entity Type | Entity performing the kill |
-| tgt        | Entity Type | Entity that was killed     |
+When a an entity directly kills another entity using melee or projectile damage. Potions, and fire do not trigger this.
 
-### EntityDeath
+| Parameters | Data Type   | Description                                                  |
+| ---------- | ----------- | ------------------------------------------------------------ |
+| src        | Entity Type | Entity performing the kill                                   |
+| tgt        | Entity Type | Entity that was killed                                       |
+| weapon     | Item Type   | The weapon used to kill the target. It is similar to Entity Type's mainHand check but  it accounts for Tridents. |
 
-This is the reverse of the EntityKill. The src and tgt here are swapped.
+### EntityKilled
 
-| Parameters | Data Type   | Description                |
-| ---------- | ----------- | -------------------------- |
-| src        | Entity Type | Entity that was killed     |
-| tgt        | Entity Type | Entity performing the kill |
+This trigger is the same as EntityAttack, but with the src and tgt swapped. 
+
+### PlayerRightClick
+
+| Parameters | Data Type   | Description                      |
+| ---------- | ----------- | -------------------------------- |
+| src        | Entity Type | Player right clicking the entity |
+| tgt        | Entity Type | Entity being right clicked       |
 
 ### PlayerRespawn
 
